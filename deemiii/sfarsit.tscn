@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://whi1ge7j2oji"]
+
+[ext_resource type="Texture2D" uid="uid://cdstryvnagp1g" path="res://B7DB03C9-3D00-41BD-B49E-97399C54BED9.png" id="1_d60ut"]
+
+[node name="Sfarsit" type="Node2D" unique_id=871190693]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1945037178]
+position = Vector2(576, 324)
+scale = Vector2(0.75000006, 0.6328125)
+texture = ExtResource("1_d60ut")

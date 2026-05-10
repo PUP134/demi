@@ -1,0 +1,247 @@
+[gd_scene format=3 uid="uid://b17mxiddpj14v"]
+
+[ext_resource type="Texture2D" uid="uid://c85w80pqw483n" path="res://12D03689-34D6-4323-A86E-05BD54E39AF7.png" id="1_s3uoc"]
+[ext_resource type="Script" uid="uid://1o4td2dfvmnu" path="res://demi.gd" id="2_fd52h"]
+[ext_resource type="Texture2D" uid="uid://347d3ja7xcdk" path="res://ChatGPT Image 1 apr. 2026, 19_58_16.png" id="3_lcw1o"]
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_s3uoc"]
+a = Vector2(3, 436)
+b = Vector2(1, 643)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_ifqnk"]
+a = Vector2(-34.79962, -73.77893)
+b = Vector2(-11.799622, -60.77893)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_fd52h"]
+a = Vector2(-54.29718, -26.604126)
+b = Vector2(-18.29718, -30.604126)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lcw1o"]
+size = Vector2(213.8533, 138.9236)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gn80p"]
+size = Vector2(70, 97)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_3mcru"]
+a = Vector2(-2.72229, -179.7779)
+b = Vector2(23.27771, -3.777893)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_4u05c"]
+a = Vector2(1040.4543, 52.96875)
+b = Vector2(-106.54559, 55.96875)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_gnc3g"]
+a = Vector2(128.93146, -190.09369)
+b = Vector2(125.93146, 86.90631)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8kwsx"]
+size = Vector2(54, 188.15828)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cosst"]
+size = Vector2(177.97058, 167.49814)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_025lp"]
+a = Vector2(60.710876, -238.61047)
+b = Vector2(-210.28912, -526.6105)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_f18gr"]
+a = Vector2(-210.427, -293.396)
+b = Vector2(155.573, 44.604004)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_1w0tl"]
+a = Vector2(-27.170715, -111.82709)
+b = Vector2(-29.170715, -210.82709)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3mcru"]
+size = Vector2(75.00011, 88.99999)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kdubu"]
+atlas = ExtResource("3_lcw1o")
+region = Rect2(384, 0, 188, 221)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rj586"]
+atlas = ExtResource("3_lcw1o")
+region = Rect2(708, 207, 136, 194)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4d7sh"]
+atlas = ExtResource("3_lcw1o")
+region = Rect2(568, 207, 136, 194)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q6r6c"]
+atlas = ExtResource("3_lcw1o")
+region = Rect2(422, 559, 138, 182)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d21ai"]
+atlas = ExtResource("3_lcw1o")
+region = Rect2(560, 559, 138, 182)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ir8iy"]
+atlas = ExtResource("3_lcw1o")
+region = Rect2(708, 753, 136, 185)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hqns4"]
+atlas = ExtResource("3_lcw1o")
+region = Rect2(848, 753, 136, 185)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x0ka3"]
+atlas = ExtResource("3_lcw1o")
+region = Rect2(988, 753, 136, 185)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0h7mo"]
+atlas = ExtResource("3_lcw1o")
+region = Rect2(988, 568, 136, 185)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nr8wp"]
+atlas = ExtResource("3_lcw1o")
+region = Rect2(422, 387, 134, 187)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d2bti"]
+atlas = ExtResource("3_lcw1o")
+region = Rect2(560, 387, 134, 187)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ta5nu"]
+atlas = ExtResource("3_lcw1o")
+region = Rect2(698, 387, 134, 187)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4u05c"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kdubu")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rj586")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4d7sh")
+}],
+"loop": true,
+"name": &"walk_down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q6r6c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d21ai")
+}],
+"loop": true,
+"name": &"walk_left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ir8iy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hqns4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x0ka3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0h7mo")
+}],
+"loop": true,
+"name": &"walk_right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nr8wp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d2bti")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ta5nu")
+}],
+"loop": true,
+"name": &"walk_up",
+"speed": 5.0
+}]
+
+[node name="scari_cn" type="Node2D" unique_id=1562969572]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1403807169]
+position = Vector2(576, 323)
+scale = Vector2(0.74999994, 0.63183594)
+texture = ExtResource("1_s3uoc")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=46299538]
+visible = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=682355420]
+shape = SubResource("SegmentShape2D_s3uoc")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=139951010]
+position = Vector2(38.79962, 512.77893)
+shape = SubResource("SegmentShape2D_ifqnk")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D" unique_id=455878451]
+position = Vector2(82.29718, 479.60413)
+shape = SubResource("SegmentShape2D_fd52h")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="StaticBody2D" unique_id=2055290349]
+position = Vector2(144.5, 413)
+rotation = 0.4502949
+shape = SubResource("RectangleShape2D_lcw1o")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="StaticBody2D" unique_id=512863718]
+position = Vector2(302, 403.5)
+shape = SubResource("RectangleShape2D_gn80p")
+
+[node name="CollisionShape2D6" type="CollisionShape2D" parent="StaticBody2D" unique_id=65867622]
+position = Vector2(187.72229, 528.7779)
+shape = SubResource("SegmentShape2D_3mcru")
+
+[node name="CollisionShape2D7" type="CollisionShape2D" parent="StaticBody2D" unique_id=505005280]
+position = Vector2(108.54559, 590.03125)
+shape = SubResource("SegmentShape2D_4u05c")
+
+[node name="CollisionShape2D8" type="CollisionShape2D" parent="StaticBody2D" unique_id=562766614]
+position = Vector2(1022.06854, 554.0937)
+shape = SubResource("SegmentShape2D_gnc3g")
+
+[node name="CollisionShape2D9" type="CollisionShape2D" parent="StaticBody2D" unique_id=940131594]
+position = Vector2(820, 424.92087)
+shape = SubResource("RectangleShape2D_8kwsx")
+
+[node name="CollisionShape2D10" type="CollisionShape2D" parent="StaticBody2D" unique_id=2138659126]
+position = Vector2(733.91864, 417.21112)
+rotation = 0.2443461
+shape = SubResource("RectangleShape2D_cosst")
+
+[node name="CollisionShape2D11" type="CollisionShape2D" parent="StaticBody2D" unique_id=1204262716]
+position = Vector2(755.2891, 565.6105)
+shape = SubResource("SegmentShape2D_025lp")
+
+[node name="CollisionShape2D12" type="CollisionShape2D" parent="StaticBody2D" unique_id=404090954]
+position = Vector2(991.427, 320.396)
+shape = SubResource("SegmentShape2D_f18gr")
+
+[node name="CollisionShape2D13" type="CollisionShape2D" parent="StaticBody2D" unique_id=1474707437]
+position = Vector2(811.1707, 212.82709)
+shape = SubResource("SegmentShape2D_1w0tl")
+
+[node name="Demi" type="CharacterBody2D" parent="." unique_id=2127282163]
+position = Vector2(579.67303, 392.2386)
+script = ExtResource("2_fd52h")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Demi" unique_id=413112319]
+visible = false
+position = Vector2(445.82697, 150.26141)
+scale = Vector2(0.9999991, 0.9999999)
+shape = SubResource("RectangleShape2D_3mcru")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Demi" unique_id=1428207764]
+position = Vector2(453.20193, 94.85514)
+scale = Vector2(1.2817167, 1.444853)
+sprite_frames = SubResource("SpriteFrames_4u05c")
+animation = &"walk_up"
